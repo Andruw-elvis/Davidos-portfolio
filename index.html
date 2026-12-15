@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Davido — Official Portfolio | DMW · 30BG</title>
+<meta name="description" content="Official portfolio of Davido — David Adedeji Adeleke. Global Afrobeats Icon, Grammy Nominated, Founder of DMW.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     LIGHTBOX
+     ============================================================ -->
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" id="lbClose">&times;</button>
+  <img class="lb-img" id="lbImg" src="" alt="">
+</div>
+
+<!-- ============================================================
+     MOBILE MENU
+     ============================================================ -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about">About</a>
+  <a href="#timeline">Journey</a>
+  <a href="#music">Music</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#fanclub">Fan Club</a>
+  <a href="#awards">Awards</a>
+  <a href="#brand">Brand</a>
+</div>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<nav class="nav" id="mainNav">
+  <!-- Brand Logo (top left) -->
+  <a href="#hero" class="nav-brand">
+    <!-- DMW / Davido brand logo — using his OBO album cover as brand icon -->
+    <img
+      src="./logo.jpeg"
+      alt="Davido DMW Logo"
+      class="nav-logo-img">
+    <!-- <span class="nav-brand-text">DAVIDO</span> -->
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#timeline">Journey</a></li>
+    <li><a href="#music">Music</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#fanclub">Fan Club</a></li>
+    <li><a href="#awards">Awards</a></li>
+    <li><a href="#brand">Brand</a></li>
+  </ul>
+
+  <button class="nav-toggle" id="menuToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero" id="hero">
+
+  <!-- Backdrop watermark name -->
+  <div class="hero-backdrop-name">DAVIDO</div>
+
+  <div class="hero-inner container">
+
+    <!-- Left: Photo -->
+    <div class="hero-img-wrap reveal">
+      <div class="hero-img-frame">
+        <!-- Hero image: stage performance in blue tracksuit -->
+        <img
+          src="./rise to stardom.jpeg"
+          alt="Davido rise to stardom"
+          loading="eager">
+      </div>
+      <!-- Floating stat card -->
+      <div class="hero-accent">
+        <span class="hero-accent-num" data-count="5" data-suffix="B+">5B+</span>
+        <div class="hero-accent-lbl">Global Streams</div>
+      </div>
+    </div>
+
+    <!-- Right: Text -->
+    <div class="hero-text">
+      <span class="hero-eyebrow">Born in Atlanta · Made in Lagos · Known Everywhere</span>
+
+      <h1 class="hero-name">DA<em>VI</em>DO.</h1>
+
+      <div class="hero-rule"></div>
+
+      <p class="hero-sub">
+        David Adedeji Adeleke — known globally as Davido — is the architect of Afrobeats' rise onto the world stage. Grammy nominated. DMW Founder. 30BG.
+      </p>
+
+      <div class="hero-stats">
+        <div>
+          <span class="h-stat-num" data-count="14" data-suffix="+">14+</span>
+          <div class="h-stat-lbl">Years Active</div>
+        </div>
+        <div>
+          <span class="h-stat-num" data-count="4">4</span>
+          <div class="h-stat-lbl">Albums</div>
+        </div>
+        <div>
+          <span class="h-stat-num" data-count="3">3</span>
+          <div class="h-stat-lbl">Grammy Noms</div>
+        </div>
+      </div>
+
+      <div class="hero-cta">
+        <a href="#music" class="btn btn-dark">Explore Music</a>
+        <a href="#about" class="btn btn-outline">Read Story</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     STREAMING STRIP
+     ============================================================ -->
+<div class="stream-strip">
+  <div class="stream-strip-inner">
+    <span class="stream-lbl">Stream Davido on</span>
+
+    <a href="https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh" target="_blank" rel="noopener" class="stream-btn">
+      <svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+      Spotify
+    </a>
+
+    <a href="https://music.apple.com/us/artist/davido/254654363" target="_blank" rel="noopener" class="stream-btn">
+      <svg viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+      Apple Music
+    </a>
+
+    <a href="https://www.boomplay.com/artists/52740" target="_blank" rel="noopener" class="stream-btn">
+      <svg viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm.5 6a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zm0 1a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z"/></svg>
+      Boomplay
+    </a>
+
+    <a href="https://music.youtube.com/channel/UCNMaBFQEoiMCAr0OswNDqXw" target="_blank" rel="noopener" class="stream-btn">
+      <svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+      YouTube Music
+    </a>
+
+    <a href="https://audiomack.com/davido" target="_blank" rel="noopener" class="stream-btn">
+      <svg viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zM7 8h2v8H7V8zm4-2h2v12h-2V6zm4 4h2v4h-2v-4z"/></svg>
+      Audiomack
+    </a>
+  </div>
+</div>
+
+<!-- ============================================================
+     ABOUT
+     ============================================================ -->
+<section class="section about-section" id="about">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">The Man</span>
+      <h2 class="section-title">More Than Music.<br>A Movement.</h2>
+    </div>
+
+    <div class="about-grid">
+
+      <!-- Left: image — graduation day photo -->
+      <div class="about-img-wrap reveal">
+        <img
+          src="./img03_teen_school.jpg"
+          alt="Young Davido — early years"
+          loading="lazy">
+        <span class="about-img-tag">Early Years</span>
+      </div>
+
+      <!-- Right: text + facts -->
+      <div class="about-text reveal">
+        <div class="rule"></div>
+        <p>Born November 21, 1992 in Atlanta, Georgia and raised in Lagos, Nigeria — David Adedeji Adeleke chose passion over privilege. The son of business magnate Adedeji Adeleke, he attended the British International School in Lagos before moving to the US for university.</p>
+        <p>Enrolled in Business Administration at Oakwood University, he secretly converted his dorm room into a recording studio. He dropped out. The gamble reshaped a continent's sound.</p>
+        <p>Over 5 billion streams. 30+ international awards. Three Grammy nominations. The most-followed Afrobeats artist across all social media. Forbes cover. Madison Square Garden. The O2 Arena. Davido is not just an artist — he is the architect of a genre's global rise.</p>
+
+        <ul class="about-facts">
+          <li><span class="fact-k">Full Name</span>   <span class="fact-v">David Adedeji Adeleke</span></li>
+          <li><span class="fact-k">Born</span>        <span class="fact-v">Nov 21, 1992 · Atlanta, USA</span></li>
+          <li><span class="fact-k">Origin</span>      <span class="fact-v">Lagos, Nigeria</span></li>
+          <li><span class="fact-k">Genre</span>       <span class="fact-v">Afrobeats · Afro-pop · Afro-fusion</span></li>
+          <li><span class="fact-k">Label</span>       <span class="fact-v">DMW · Sony · Columbia · RCA</span></li>
+          <li><span class="fact-k">Active Since</span><span class="fact-v">2011</span></li>
+          <li><span class="fact-k">Fanbase</span>     <span class="fact-v">30 Billion Gang (30BG)</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     TIMELINE
+     ============================================================ -->
+<section class="section timeline-section" id="timeline">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Career Journey</span>
+      <h2 class="section-title">Four Phases.<br>One Legacy.</h2>
+    </div>
+
+    <div class="tl-grid">
+
+      <!-- Phase 1: Early Life -->
+      <div class="tl-item reveal">
+        <div class="tl-yr">1992</div>
+        <div class="tl-line"><div class="tl-dot"></div></div>
+        <div class="tl-body">
+          <div class="tl-phase">Phase I — Origin</div>
+          <div class="tl-title">The Rich Kid Who Chose Music</div>
+          <p class="tl-text">Born into privilege in Atlanta, raised in Lagos. David attended the British International School and later moved to the US for Oakwood University — where he secretly turned his dorm into a studio. He dropped out and never looked back.</p>
+          <!-- Family photo -->
+          <div class="tl-img">
+            <img src="./Family photo.jpg" alt="Davido family photo — early years" loading="lazy">
+          </div>
+          <!-- With mama photo -->
+          <div class="tl-img" style="margin-top:6px;">
+            <img src="./IMG_20261129_070141.jpg" alt="Young Davido with his mother" loading="lazy">
+          </div>
+          <div class="tl-tags">
+            <span class="tl-tag">Atlanta, USA</span>
+            <span class="tl-tag">Lagos, Nigeria</span>
+            <span class="tl-tag">British Int'l School</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Phase 2: Breakthrough -->
+      <div class="tl-item reveal">
+        <div class="tl-yr">2011</div>
+        <div class="tl-line"><div class="tl-dot"></div></div>
+        <div class="tl-body">
+          <div class="tl-phase">Phase II — Breakthrough</div>
+          <div class="tl-title">Dami Duro Changes Everything</div>
+          <p class="tl-text">"Dami Duro" ignited Nigeria overnight and proved Davido was more than a wealthy man's son — he was a hitmaker. His debut album <em>Omo Baba Olowo</em> followed in 2012, and at The Headies he claimed the coveted Next Rated Award. The "before & after" transformation stunned the industry.</p>
+          <!-- Before/after comparison photo -->
+          <div class="tl-img">
+            <img src="./Breakthrough.jpeg" alt="Davido early performance — breakthrough era" loading="lazy">
+          </div>
+          <div class="tl-tags">
+            <span class="tl-tag">Dami Duro (2011)</span>
+            <span class="tl-tag">Omo Baba Olowo (2012)</span>
+            <span class="tl-tag">Headies Next Rated</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Phase 3: Global Rise -->
+      <div class="tl-item reveal">
+        <div class="tl-yr">2015</div>
+        <div class="tl-line"><div class="tl-dot"></div></div>
+        <div class="tl-body">
+          <div class="tl-phase">Phase III — Global Domination</div>
+          <div class="tl-title">From Lagos to the World</div>
+          <p class="tl-text">"Fall" became one of the longest-charting Nigerian songs on the US Billboard Hot 100. He signed to Sony Music and RCA Records, founded DMW, and sold out arenas across Africa, Europe, and the United States. FIFA selected him to headline the 2022 World Cup ceremony — seen by over 250 million viewers.</p>
+          <!-- RCA signing photo -->
+          <div class="tl-img">
+            <img src="./RCA Records.jpeg" alt="Davido at RCA Records office" loading="lazy">
+          </div>
+          <!-- Sony signing photo -->
+          <div class="tl-img" style="margin-top:6px;">
+            <img src="./img18_sony_sign.jpg" alt="Davido signing Sony Music deal" loading="lazy">
+          </div>
+          <!-- Afrobeats artists collage -->
+          <div class="tl-img" style="margin-top:6px;">
+            <img src="./img08_ Davido label.jpg" alt="Davido Label" loading="lazy">
+          </div>
+          <div class="tl-tags">
+            <span class="tl-tag">Sony · RCA Records</span>
+            <span class="tl-tag">DMW Founded</span>
+            <span class="tl-tag">Billboard US</span>
+            <span class="tl-tag">FIFA World Cup 2022</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Phase 4: Legacy -->
+      <div class="tl-item reveal">
+        <div class="tl-yr">2023</div>
+        <div class="tl-line"><div class="tl-dot"></div></div>
+        <div class="tl-body">
+          <div class="tl-phase">Phase IV — Resilience &amp; Legacy</div>
+          <div class="tl-title">Timeless: A Return Through Grief</div>
+          <p class="tl-text">After the tragic loss of his son, Davido returned with <em>Timeless</em> — the first African album to top the iTunes chart globally. It debuted #37 on the Billboard 200, #10 on the UK Albums Chart, and broke Boomplay records. Three Grammy nominations followed. Madison Square Garden sold out in April 2024. Forbes covered him. The legacy phase had arrived.</p>
+          <!-- Concert with arms wide -->
+          <div class="tl-img">
+            <img src="./Withs arms wide open.jpeg" alt="Davido on stage with arms wide — Timeless era" loading="lazy">
+          </div>
+          <!-- Stage pink lights -->
+          <div class="tl-img" style="margin-top:6px;">
+            <img src="./1795931840988.jpg" alt="Davido performing under stage lights" loading="lazy">
+          </div>
+          <div class="tl-tags">
+            <span class="tl-tag">Timeless (2023)</span>
+            <span class="tl-tag">3× Grammy Nominated</span>
+            <span class="tl-tag">MSG 2024</span>
+            <span class="tl-tag">O2 Arena</span>
+            <span class="tl-tag">Forbes Cover</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     DISCOGRAPHY
+     ============================================================ -->
+<section class="section disco-section" id="music">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Discography</span>
+      <h2 class="section-title">The Records.</h2>
+      <p class="section-body">Four studio albums. Billions of streams. A body of work that documents the evolution of a genre and a generation.</p>
+    </div>
+
+    <div class="albums-grid" style="margin-top:2.5rem;">
+
+      <!-- Album 1: Omo Baba Olowo -->
+      <div class="album-card reveal">
+        <div class="album-cover">
+          <!-- OBO cover art (Image 11 — the actual HKN Music OBO cover) -->
+          <img
+            src="./Omo baba olowo.jpeg"
+            alt="Omo Baba Olowo — The Genesis album cover"
+            loading="lazy">
+          <span class="album-yr-tag">2012</span>
+        </div>
+        <div class="album-info">
+          <div class="album-name">Omo Baba Olowo</div>
+          <div class="album-meta">Debut Album · 2012 · HKN Music / DMW</div>
+          <div class="album-tracks">
+            <strong>Key Tracks:</strong><br>
+            Dami Duro · Overseas · All of You · Back When · Ekuro
+          </div>
+          <div class="alb-links">
+            <a href="https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh" target="_blank" rel="noopener" class="alb-link">Spotify</a>
+            <a href="https://music.apple.com/us/artist/davido/254654363" target="_blank" rel="noopener" class="alb-link">Apple Music</a>
+            <a href="https://www.boomplay.com/artists/52740" target="_blank" rel="noopener" class="alb-link">Boomplay</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Album 2: A Good Time — using the rise portrait as cover -->
+      <div class="album-card reveal">
+        <div class="album-cover">
+          <img
+            src="./1795880844604.jpg"
+            alt="A Good Time — Davido album cover"
+            loading="lazy">
+          <span class="album-yr-tag">2019</span>
+        </div>
+        <div class="album-info">
+          <div class="album-name">A Good Time</div>
+          <div class="album-meta">Studio Album · 2019 · Sony / RCA / DMW</div>
+          <div class="album-tracks">
+            <strong>Key Tracks:</strong><br>
+            Blow My Mind · Risky (ft. Popcaan) · Fall · IF · Shopping Spree
+          </div>
+          <div class="alb-links">
+            <a href="https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh" target="_blank" rel="noopener" class="alb-link">Spotify</a>
+            <a href="https://music.apple.com/us/artist/davido/254654363" target="_blank" rel="noopener" class="alb-link">Apple Music</a>
+            <a href="https://www.boomplay.com/artists/52740" target="_blank" rel="noopener" class="alb-link">Boomplay</a>
+            <a href="https://music.youtube.com/channel/UCNMaBFQEoiMCAr0OswNDqXw" target="_blank" rel="noopener" class="alb-link">YT Music</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Album 3: A Better Time — editorial shot -->
+      <div class="album-card reveal">
+        <div class="album-cover">
+          <img
+            src="./1795880872928.jpg"
+            alt="A Better Time — Davido album cover"
+            loading="lazy">
+          <span class="album-yr-tag">2020</span>
+        </div>
+        <div class="album-info">
+          <div class="album-name">A Better Time</div>
+          <div class="album-meta">Studio Album · 2020 · DMW / Sony</div>
+          <div class="album-tracks">
+            <strong>Key Tracks:</strong><br>
+            FEM · Holy Ground (ft. Nicki Minaj) · Shopping Spree (ft. Chris Brown) · The Best · Jowo
+          </div>
+          <div class="alb-links">
+            <a href="https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh" target="_blank" rel="noopener" class="alb-link">Spotify</a>
+            <a href="https://music.apple.com/us/artist/davido/254654363" target="_blank" rel="noopener" class="alb-link">Apple Music</a>
+            <a href="https://www.boomplay.com/artists/52740" target="_blank" rel="noopener" class="alb-link">Boomplay</a>
+            <a href="https://audiomack.com/davido" target="_blank" rel="noopener" class="alb-link">Audiomack</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Album 4: Timeless — stage blue performance -->
+      <div class="album-card reveal">
+        <div class="album-cover">
+          <img
+            src="./timeless cover (1).jpeg"
+            alt="Timeless — Davido album cover"
+            loading="lazy">
+          <span class="album-yr-tag">2023</span>
+        </div>
+        <div class="album-info">
+          <div class="album-name">Timeless</div>
+          <div class="album-meta">Studio Album · 2023 · DMW / Columbia / Sony</div>
+          <div class="album-tracks">
+            <strong>Key Tracks:</strong><br>
+            Unavailable (ft. Musa Keys) · Feel · Champion Sound · Kante (ft. Fave) · No Competition (ft. Asake)
+          </div>
+          <div class="alb-links">
+            <a href="https://open.spotify.com/album/6lI21W76LD0S3vC55GrfSS" target="_blank" rel="noopener" class="alb-link">Spotify</a>
+            <a href="https://music.apple.com/us/artist/davido/254654363" target="_blank" rel="noopener" class="alb-link">Apple Music</a>
+            <a href="https://www.boomplay.com/artists/52740" target="_blank" rel="noopener" class="alb-link">Boomplay</a>
+            <a href="https://music.youtube.com/channel/UCNMaBFQEoiMCAr0OswNDqXw" target="_blank" rel="noopener" class="alb-link">YT Music</a>
+            <a href="https://audiomack.com/davido" target="_blank" rel="noopener" class="alb-link">Audiomack</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Album 5: 5ive — stage blue performance -->
+      <div class="album-card reveal">
+        <div class="album-cover">
+          <img
+            src="./1_PjlAlWHJYS9ER6XkWas3Ug.webp"
+            alt="5ive — Davido album cover"
+            loading="lazy">
+          <span class="album-yr-tag">2025</span>
+        </div>
+        <div class="album-info">
+          <div class="album-name">5ive</div>
+          <div class="album-meta">Studio Album · 2025 · DMW / Columbia / Sony</div>
+          <div class="album-tracks">
+            <strong>Key Tracks:</strong><br>
+            Awuke (feat. YG Marley) · Funds (feat. Odumodublvck & Chike) · With You (feat. Omah Lay) · Offa Me (feat. Victoria Monét) · Titanium (feat. Chris Brown) · Be There Still .
+          </div>
+          <div class="alb-links">
+            <a href="https://open.spotify.com/embed/album/4jzhMxpTkAm2pxUuamulT8?utm_source=chatgpt.com" target="_blank" rel="noopener" class="alb-link">Spotify</a>
+            <a href="https://music.apple.com/us/album/5ive/1780380016?utm_source=chatgpt.com" target="_blank" rel="noopener" class="alb-link">Apple Music</a>
+            <a href="https://www.boomplay.com/search/5ive%20Davido?utm_source=chatgpt.com" target="_blank" rel="noopener" class="alb-link">Boomplay</a>
+            <a href="https://music.youtube.com/search?q=Davido+5ive+album&utm_source=chatgpt.com" target="_blank" rel="noopener" class="alb-link">YT Music</a>
+            <a href="https://audiomack.com/davido/album/5ive-3495895?utm_source=chatgpt.com" target="_blank" rel="noopener" class="alb-link">Audiomack</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Album 6: Oriadé — stage blue performance -->
+      <div class="album-card reveal">
+        <div class="album-cover">
+          <img
+            src="./Davido-Oriade-cover-art.jpeg"
+            alt="Oriadé — Davido album cover"
+            loading="lazy">
+          <span class="album-yr-tag">2026</span>
+        </div>
+        <div class="album-info">
+          <div class="album-name">Oriadé</div>
+          <div class="album-meta">Studio Album · 2026 · DMW / Columbia / Sony</div>
+          <div class="album-tracks">
+            <strong>Key Tracks:</strong><br>
+            I Know Who I Be" (with Jazzwrld & GL_Ceejay) · Gimme Dat Ting (with NO11) · Amazing Grace (feat. Black Sherif) · B4 B4 (with Mayorkun & FOLA) · Tell Everybody (feat. Leon Thomas) · My Light (with Llona)
+          </div>
+          <div class="alb-links">
+            <a href="https://open.spotify.com/search/Davido%20Oriad%C3%A9?utm_source=chatgpt.com" target="_blank" rel="noopener" class="alb-link">Spotify</a>
+            <a href="https://music.youtube.com/search?q=Davido+Oriade+album&utm_source=chatgpt.com" target="_blank" rel="noopener" class="alb-link">Apple Music</a>
+            <a href="https://www.boomplay.com/search/Oriade%20Davido?utm_source=chatgpt.com" target="_blank" rel="noopener" class="alb-link">Boomplay</a>
+            <a href="https://music.youtube.com/search?q=Davido+Oriade+album&utm_source=chatgpt.com" target="_blank" rel="noopener" class="alb-link">YT Music</a>
+            <a href="https://audiomack.com/search?q=Davido+Oriade&utm_source=chatgpt.com" target="_blank" rel="noopener" class="alb-link">Audiomack</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Collaborations -->
+    <div class="reveal" style="margin-top:3rem;">
+      <span class="section-label">Notable Collaborations</span>
+      <div class="collab-pills">
+        <span class="c-pill">Chris Brown</span>
+        <span class="c-pill">Nicki Minaj</span>
+        <span class="c-pill">Lil Baby</span>
+        <span class="c-pill">Popcaan</span>
+        <span class="c-pill">Meek Mill</span>
+        <span class="c-pill">Summer Walker</span>
+        <span class="c-pill">Skepta</span>
+        <span class="c-pill">Asake</span>
+        <span class="c-pill">Angelique Kidjo</span>
+        <span class="c-pill">Focalistic</span>
+        <span class="c-pill">Musa Keys</span>
+        <span class="c-pill">Wale</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     QUOTE BLOCK
+     ============================================================ -->
+<div class="quote-wrap reveal">
+  <span class="quote-mark">&ldquo;</span>
+  <p class="quote-text">There is a time for everything — a time to grieve and a time to heal, a time to laugh and a time to dance.</p>
+  <p class="quote-attr">— Davido, on the making of Timeless · 2023</p>
+</div>
+
+<!-- ============================================================
+     PHOTO GALLERY
+     ============================================================ -->
+<section class="section gallery-section" id="gallery">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Gallery</span>
+      <h2 class="section-title">In The Spotlight.</h2>
+      <p class="section-body">Concerts, brand campaigns, signing moments, and international tours — the moments that defined a legacy.</p>
+    </div>
+
+    <div class="gallery-grid reveal">
+
+      <!-- Row 1 -->
+      <div class="g-item g-span-8">
+        <img src="./Withs arms wide open.jpeg" alt="Davido commanding the stage — arms spread wide">
+        <div class="g-cap">Live Performance · World Tour</div>
+      </div>
+      <div class="g-item g-span-4">
+        <img src="./img14_stage_pink.jpg" alt="Davido on stage with pink lights">
+        <div class="g-cap">Stage Energy</div>
+      </div>
+
+      <!-- Row 2 -->
+      <div class="g-item g-span-4b">
+        <img src="./1795931779557.jpg" alt="Davido blue stage performance">
+        <div class="g-cap">Timeless Era Performance</div>
+      </div>
+      <div class="g-item g-span-4b">
+        <img src="./1795880536660.jpg" alt="Davido music video shoot">
+        <div class="g-cap">Music Video Shoot</div>
+      </div>
+      <div class="g-item g-span-4b">
+        <img src="./img08_afrobeats_crew.jpg" alt="Davido with Afrobeats artists">
+        <div class="g-cap">Afrobeats Generation</div>
+      </div>
+
+      <!-- Row 3 -->
+      <div class="g-item g-span-6">
+        <img src="./img18_sony_sign.jpg" alt="Davido signing Sony Music deal">
+        <div class="g-cap">Sony Music Signing</div>
+      </div>
+      <div class="g-item g-span-3">
+        <img src="./RCA Records.jpeg" alt="Davido at RCA Records">
+        <div class="g-cap">RCA Records</div>
+      </div>
+      <div class="g-item g-span-3">
+        <img src="./1795880687948.jpg" alt="Davido with Columbia Records plaques">
+        <div class="g-cap">Columbia Plaques</div>
+      </div>
+
+      <!-- Row 4 -->
+      <div class="g-item g-span-4">
+        <img src="./1795880771849.jpg" alt="Davido Billboard editorial shoot">
+        <div class="g-cap">Editorial · Billboard</div>
+      </div>
+      <div class="g-item g-span-4">
+        <img src="./img12_portrait_cap.jpg" alt="Davido portrait">
+        <div class="g-cap">Portrait</div>
+      </div>
+      <div class="g-item g-span-4">
+        <img src="./Breakthrough.jpeg" alt="Davido early performance">
+        <div class="g-cap">Early Performance</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FAN CLUB / INSTAGRAM
+     ============================================================ -->
+<section class="section fanclub-section" id="fanclub">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">30BG Fan Club</span>
+      <h2 class="section-title">Join The Movement.</h2>
+      <p class="section-body">Follow Davido on Instagram for exclusive behind-the-scenes content, tour announcements, and moments with the 30BG family. @davidoofficial</p>
+    </div>
+
+    <div class="ig-grid reveal">
+
+      <div class="ig-item">
+        <img src="./1795931313747.jpg" alt="Young Davido — throwback" loading="lazy">
+        <div class="ig-overlay"><div class="ig-overlay-lbl">Throwback</div></div>
+      </div>
+
+      <div class="ig-item">
+        <img src="./IMG_20261129_070141.jpg" alt="Davido with his mother — Mama post" loading="lazy">
+        <div class="ig-overlay"><div class="ig-overlay-lbl">Mama ❤️</div></div>
+      </div>
+
+      <!-- <div class="ig-item">
+        <img src="./image/7nwnohBQGF3SccRZOvLvUyAcFU4kHhQYYYUc3kt1ky1qS2yrtjXmNDz37aIIREOuQK0kmLVh42SMa-owAsuVX4l77Qbx0z6avJuFzlBFNpOt524oQuIavcgRmnbeI463VLdrlTxceEQ_IyYYsOgwPyzKQ_-bR_eQHNxiXhDzhzZE7dQxGSVnLTRDSGe4ISeG.jpeg" alt="Davido school portrait" loading="lazy">
+        <div class="ig-overlay"><div class="ig-overlay-lbl">School Days</div></div>
+      </div> -->
+
+      <div class="ig-item">
+        <img src="./enhanced_school_photo.jpg" alt="Davido in school uniform" loading="lazy">
+        <div class="ig-overlay"><div class="ig-overlay-lbl">Before the Fame</div></div>
+      </div>
+
+      <div class="ig-item">
+        <img src="./1795931779557.jpg" alt="Davido performing" loading="lazy">
+        <div class="ig-overlay"><div class="ig-overlay-lbl">On Stage</div></div>
+      </div>
+
+      <div class="ig-item">
+        <img src="./1795931667000.jpg" alt="Davido editorial" loading="lazy">
+        <div class="ig-overlay"><div class="ig-overlay-lbl">Fashion</div></div>
+      </div>
+
+      <div class="ig-item">
+        <img src="./1795931840988.jpg" alt="Davido concert" loading="lazy">
+        <div class="ig-overlay"><div class="ig-overlay-lbl">Arena Night</div></div>
+      </div>
+
+      <div class="ig-item">
+        <img src="./1795931860264.jpg" alt="Davido music video" loading="lazy">
+        <div class="ig-overlay"><div class="ig-overlay-lbl">Music Video</div></div>
+      </div>
+
+      <div class="ig-item">
+        <img src="./Family photo.jpg" alt="Davido family portrait" loading="lazy">
+        <div class="ig-overlay"><div class="ig-overlay-lbl">Family First</div></div>
+      </div>
+
+    </div>
+
+    <div class="ig-cta reveal">
+      <a href="https://www.instagram.com/davido/" target="_blank" rel="noopener" class="ig-btn">
+        <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        @davido — Follow on Instagram
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ACHIEVEMENTS & CERTIFICATIONS
+     ============================================================ -->
+<section class="section awards-section" id="awards">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Recognition</span>
+      <h2 class="section-title">Awards &amp; Milestones.</h2>
+      <p class="section-body" style="color:var(--sand);">A career measured not just in awards — but in cultural impact.</p>
+    </div>
+
+    <div class="ach-grid reveal">
+      <div class="ach-item">
+        <span class="ach-icon">★</span>
+        <div class="ach-title">3× Grammy Nominated</div>
+        <div class="ach-desc">Global Music Album · Performance · Best African Music Performance (2024)</div>
+      </div>
+      <div class="ach-item">
+        <span class="ach-icon">◆</span>
+        <div class="ach-title">BET Awards</div>
+        <div class="ach-desc">Multiple wins representing African music globally</div>
+      </div>
+      <div class="ach-item">
+        <span class="ach-icon">◎</span>
+        <div class="ach-title">MTV MAMA</div>
+        <div class="ach-desc">MTV Africa Music Awards — consistent top honoree</div>
+      </div>
+      <div class="ach-item">
+        <span class="ach-icon">⊕</span>
+        <div class="ach-title">The Headies</div>
+        <div class="ach-desc">Next Rated Award 2012 + multiple subsequent wins</div>
+      </div>
+      <div class="ach-item">
+        <span class="ach-icon">◑</span>
+        <div class="ach-title">Billboard Hot 100</div>
+        <div class="ach-desc">"Fall" — longest-charting Nigerian song in US chart history</div>
+      </div>
+      <div class="ach-item">
+        <span class="ach-icon">▲</span>
+        <div class="ach-title">O2 Arena · MSG</div>
+        <div class="ach-desc">Sold-out headline shows at London's O2 and Madison Square Garden (2024)</div>
+      </div>
+      <div class="ach-item">
+        <span class="ach-icon">◈</span>
+        <div class="ach-title">Forbes Cover 2023</div>
+        <div class="ach-desc">Featured as global media powerhouse and Afrobeats ambassador</div>
+      </div>
+      <div class="ach-item">
+        <span class="ach-icon">✦</span>
+        <div class="ach-title">5 Billion+ Streams</div>
+        <div class="ach-desc">Across Spotify, Apple Music, Boomplay, YouTube and all platforms</div>
+      </div>
+    </div>
+
+    <!-- Certifications with real images -->
+    <div style="margin-top:3rem;" class="reveal">
+      <span class="section-label" style="color:var(--gold-lt);">Certifications</span>
+      <div class="cert-grid">
+        <div class="cert-card">
+          <img class="cert-img" src="./img08_ Davido label.jpg" alt="RIAA Gold Certification — IF" loading="lazy">
+          <div class="cert-info">
+            <div class="cert-title">RIAA Gold — "IF"</div>
+            <div class="cert-sub">Certified Feb 12, 2021 · Sony Music / RCA Records</div>
+          </div>
+        </div>
+        <div class="cert-card">
+          <img class="cert-img" src="./1795880687948.jpg" alt="Columbia Records plaques" loading="lazy">
+          <div class="cert-info">
+            <div class="cert-title">Columbia Records Plaques</div>
+            <div class="cert-sub">"IF" Diamond · "Fall" Platinum · US Certifications</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     BRAND & BUSINESS
+     ============================================================ -->
+<section class="section brand-section" id="brand">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Business &amp; Brand</span>
+      <h2 class="section-title">Beyond the Stage.</h2>
+      <p class="section-body">An empire extending far past music — into entrepreneurship, mentorship, philanthropy, and global partnerships.</p>
+    </div>
+
+    <div class="brand-grid reveal">
+      <div class="brand-panel">
+        <div class="brand-panel-title">Endorsements</div>
+        <ul class="brand-list">
+          <li><div class="b-dot"></div> Puma — Global Sportswear Partner</li>
+          <li><div class="b-dot"></div> MTN — Pan-African Telecom Giant</li>
+          <li><div class="b-dot"></div> Pepsi — Global Beverages Ambassador</li>
+          <li><div class="b-dot"></div> Sony Music International</li>
+          <li><div class="b-dot"></div> FIFA World Cup 2022 Soundtrack</li>
+        </ul>
+      </div>
+      <div class="brand-panel">
+        <div class="brand-panel-title">DMW — Davido Music Worldwide</div>
+        <ul class="brand-list">
+          <li><div class="b-dot"></div> Founded &amp; solely led by Davido</li>
+          <li><div class="b-dot"></div> Launched careers of multiple artists</li>
+          <li><div class="b-dot"></div> Infrastructure for next-gen Afrobeats talent</li>
+          <li><div class="b-dot"></div> Represents the 30BG brand globally</li>
+          <li><div class="b-dot"></div> Partner distribution with Sony/Columbia</li>
+        </ul>
+      </div>
+      <div class="brand-panel">
+        <div class="brand-panel-title">Vision</div>
+        <ul class="brand-list">
+          <li><div class="b-dot"></div> Expand African music's global footprint</li>
+          <li><div class="b-dot"></div> Build a multi-vertical entertainment empire</li>
+          <li><div class="b-dot"></div> Mentor the next generation of African artists</li>
+          <li><div class="b-dot"></div> Champion philanthropy across Nigeria</li>
+        </ul>
+      </div>
+      <div class="brand-panel">
+        <div class="brand-panel-title">Brand Identity</div>
+        <ul class="brand-list">
+          <li><div class="b-dot"></div> Energy — every performance is an event</li>
+          <li><div class="b-dot"></div> Luxury meets authentic street credibility</li>
+          <li><div class="b-dot"></div> 30BG — a fanbase, not just a following</li>
+          <li><div class="b-dot"></div> Resilience — comeback deeper than the setback</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <div class="footer-logo-text">DAVIDO</div>
+
+  <ul class="footer-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#timeline">Journey</a></li>
+    <li><a href="#music">Music</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#fanclub">Fan Club</a></li>
+    <li><a href="#awards">Awards</a></li>
+    <li><a href="#brand">Brand</a></li>
+  </ul>
+
+  <div class="footer-social">
+    <a href="https://www.instagram.com/davido/" target="_blank" rel="noopener" aria-label="Instagram">
+      <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+    </a>
+    <a href="https://twitter.com/davido" target="_blank" rel="noopener" aria-label="Twitter / X">
+      <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+    </a>
+    <a href="https://www.youtube.com/@Davido" target="_blank" rel="noopener" aria-label="YouTube">
+      <svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+    </a>
+    <a href="https://open.spotify.com/artist/0Y3agQaa6g2r0YmHPOO9rh" target="_blank" rel="noopener" aria-label="Spotify">
+      <svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+    </a>
+  </div>
+
+  <p class="footer-copy">© 2026 David Adedeji Adeleke · DMW · 30 Billion Gang · All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
